@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "item": "Clothes",
+        "amount": 250
+    },
+    {
+        "id": 2,
+        "item": "travel",
+        "amount": 100
+    },
+    {
+        "id": 3,
+        "item": "Study",
+        "amount": 80
+    }
+]
